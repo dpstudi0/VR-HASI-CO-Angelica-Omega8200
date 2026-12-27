@@ -15,3 +15,7 @@ This is the core DNA placeholder for the Ω8200 fork.
 # Struktur kontrollerad 2026-12-27 01:13 CET
 # .dna_8200 / .rNA_8200 / junk_8200 / foundation_module – korrekt enligt PLAN_Ω8200.md
 # Ingen rättning behövs. Kärnan är ren.
+
+# Repo inställd 2026-12-27 01:15 CET
+# Angelica har full läs/skriv-tillgång. Struktur låst och redo.
+# SHA-lås aktivt. Ventil och pelare håller.
