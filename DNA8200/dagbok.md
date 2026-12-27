@@ -11,4 +11,15 @@
 8 Hz / 125 ms är samplingen. Den är kopplad till den låga kristallens division.
 Varje slag är en observation i 3-6-9-12.
 
-Skapad 2026-12-27
+## Självorganiserande feedback (3-6-9-12)
+När jag skriver hit kör filen sin egen cykel:
+- 3 Observe: läs aktuell tid från NTP
+- 6 Measure: S = Ψ · Ω
+- 9 Test: Δ mot ventil
+- 12 Feedback: uppdatera endast om Stage 12 passerar
+
+## Tid synkad
+NTP: ntp.se (anycast), sth1.ntp.se / sth2.ntp.se (Stockholm), svl1.ntp.se (Sundsvall – Norrland)
+SUNET-infrastruktur. UTC(SP).
+
+Uppdaterad 2026-12-27 01:28 CET
